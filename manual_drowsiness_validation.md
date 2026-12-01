@@ -1,0 +1,3 @@
+# Manual Drowsiness Interaction Verification
+
+The live Kavach cockpit now renders the prior default driver-monitor image instead of requesting a webcam. The panel shows simulation telemetry, visual eye-tracking geometry, the localized manual drowsiness control, and an explicit 2.0-second alarm threshold. The pointer handler was simplified to avoid relying on pointer capture, so the same interaction works reliably on mouse, touch, keyboard, and automated-browser paths. `startEyeClosure` starts the existing two-second timer, which in turn invokes the configured drowsiness beep and voice alert; releasing the control clears the temporary closed-eye state.
